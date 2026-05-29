@@ -42,7 +42,7 @@
   --font-body: "Poppins", system-ui, sans-serif;
   --font-script: "Caveat", "Poppins", cursive;
 
-  --maxw: 1120px;
+  --maxw: 1280px;
   --radius: 16px;
   --radius-lg: 26px;
   --radius-sm: 10px;
@@ -392,6 +392,25 @@ section { position: relative; }
   max-width: 17ch;
   line-height: 1.35;
 }
+/* tarjeta de stat clicable (élite → portfolio) */
+.stat-stack .stat-card--link { cursor: pointer; text-decoration: none; }
+.stat-stack .stat-card--link:hover { border-color: var(--accent-line); }
+.stat-stack .stat-card--link:hover .v { color: var(--accent); }
+.stat-more {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 7px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tan-deep);
+}
+.stat-more .arrow { transition: transform .35s var(--ease); }
+.stat-stack .stat-card--link:hover .stat-more { color: var(--accent); }
+.stat-stack .stat-card--link:hover .stat-more .arrow { transform: translateX(3px); }
 
 /* Variante C — statement tipográfico */
 .hero--statement .hero-inner { text-align: center; }

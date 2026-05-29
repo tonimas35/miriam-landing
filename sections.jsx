@@ -214,10 +214,12 @@ function Hero({ variant, countEnabled }) {
                 <span className="v"><CountUp value={497} suffix="K" enabled={countEnabled} /></span>
                 <span className="l">cuentas alcanzadas / mes</span>
               </div>
-              <div className="stat-card">
+              <a className="stat-card stat-card--link" href={PORTFOLIO} target="_blank" rel="noopener">
                 <span className="v">élite</span>
-                <span className="l">contenido para Lamine Yamal y Ansu Fati</span>
-              </div>
+                <span className="l">contenido para Lamine Yamal y Ansu Fati
+                  <span className="stat-more">Ver casos <Icon name="arrow" size={13} className="arrow" /></span>
+                </span>
+              </a>
             </div>
           </div>
         ) : (
